@@ -1,42 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Actual Color Grid</title>
+  <style>
+    body {
+      background: white;
+      display: flex;
+      justify-content: first baseline;
+      align-items: first baseline;
+      height: 100vh;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(11, 50px);
+      grid-template-rows: repeat(6, 50px);
+      gap: 5px;
+    }
+
+    .cell {
+      width: 50px;
+      height: 50px;
+      border-radius: 10px;
+    }
+
+    /* Solid color styles */
+    .green { background-color: #97c94c; }
+    .red { background-color: #cf4424; }
+    .yellow { background-color: #ffe15e; }
+    .orange { background-color: #f59530; }
+    .teal { background-color: #4aa69e; }
+
+    /* Gradient fade cell */
+    .fade {
+      background: radial-gradient( top right, #f59530, #cf4424);
+    }
+
+    /* Double cell style */
+    .double {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: transparent;
+    }
+
+    .outer {
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .inner {
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <div class="orange"></div>
-        <div class="green"></div>
-        <div class="red"></div>
-        <div class="gren"></div>
-        <div class="orng"></div>
-        <div class="greeen"></div>
-        <div class="zinc"></div>
-        <div class="yellow"></div>
-        <div class="orggrn"></div>
-        <div class="grne"></div>
-        <div class="redyllow"></div>
-        <div class="grnee"></div>
-        <div class="yllow"></div>
-        <div class="hara"></div>
-        <div class="zink"></div>
-        <div class="llzink"></div>
-        <div class="haraaa"></div>
-<div class="zinki"></div>
-        <div class="llo"></div>
-        <div class="heera">
-        </div>
-<div class="lll"></div>
-<div class="peela"></div>
-<div class="orgred"></div>
-<div class="hira"></div>
-<div class="hora"></div>
-<div class="groon"></div>
-<div class="orgnii"></div>
-<div class="hra"></div>
-<div class="orgilal"></div>
-<div class="pila"></div>
+  <div class="grid">
+    <!-- Row 1 -->
+    <div class="orange cell"></div>
+    <div class="green cell"></div>
+    <div class="green cell"></div>
+    <div class="red cell"></div>
+    <div class="green cell"></div>
+    <div class="fade cell"></div>
+    <div class="green cell"></div>
+    <div class="teal cell"></div>
+    <div class="yellow cell"></div>
+    <div class="double cell">
+      <div class="outer orange">
+        <div class="inner green"></div>
+      </div>
+    </div>
+    <div></div>
 
+    <!-- Row 2 -->
+    <div class="green cell"></div>
+    <div class="double cell">
+      <div class="outer red">
+        <div class="inner yellow"></div>
+      </div>
+    </div>
+    <div class="green cell"></div>
+     
+    <div class="green cell"></div>
+    <div class="yellow cell"></div>
+    <div class="green cell"></div>
+    <div class="teal cell"></div>
+    <div class="double cell">
+      <div class="outer red">
+        <div class="inner teal"></div>
+      </div>
+    </div>
+    <div class="green cell"></div>
+    <div class="teal cell"></div>
+    <div></div>
+
+    <!-- Row 3 -->
+    <div class="red cell"></div>
+    <div class="green cell"></div>
+    <div class="red cell"></div>
+    <div class="yellow cell"></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div class="orange cell"></div>
+    <div class="double cell">
+      <div class="outer orange">
+        <div class="inner red"></div>
+      </div>
+    </div>
+
+    <!-- Row 4 -->
+    <div class="green cell"></div>
+    <div></div>
+    <div class="green cell"></div>
+    <div class="green cell"></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div class="orange cell"></div>
+    <div></div>
+
+    <!-- Row 5 -->
+    <div class="green cell"></div>
+    <div></div>
+    <div></div>
+    <div class="double cell">
+      <div class="outer orange">
+        <div class="inner red"></div>
+      </div>
+    </div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div class="yellow cell"></div>
+    <div></div>
+
+    <!-- Row 6 (empty row) -->
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</body>
+</html>
